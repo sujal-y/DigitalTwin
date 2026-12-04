@@ -247,7 +247,7 @@ function Interview() {
               <label className="mt-3 flex gap-2 rounded-xl border border-amber-400/20 bg-amber-500/5 p-3 text-xs text-amber-100/90">
                 <input type="checkbox" checked={consent} onChange={(e) => setConsent(e.target.checked)} className="mt-0.5" />
                 <span>
-                  I consent to webcam analysis. Video is processed <b>locally in my browser</b> and never uploaded. CareerTwin only measures observable presentation signals — it does{" "}
+                  I consent to webcam analysis. Video is processed <b>locally in my browser</b> and never uploaded. DigitalTwin only measures observable presentation signals — it does{" "}
                   <b>not</b> infer emotions, honesty or personality.
                 </span>
               </label>
@@ -594,7 +594,7 @@ function Report({ turns, onRestart }: { turns: InterviewTurn[]; onRestart: () =>
               <Metric label="Looking away from camera" value={`${rec.presence.lookingAwayPct}%`} good={rec.presence.lookingAwayPct <= 25} />
               <Metric label="Movement" value={`${rec.presence.movementScore}/100`} good={rec.presence.movementScore < 60} />
               <Metric label="Posture shifts" value={String(rec.presence.postureShifts)} good={rec.presence.postureShifts <= 4} />
-              <p className="pt-1 text-[10px] text-slate-600">Observable signals only. CareerTwin does not infer emotion, honesty or personality from faces.</p>
+              <p className="pt-1 text-[10px] text-slate-600">Observable signals only. DigitalTwin does not infer emotion, honesty or personality from faces.</p>
             </div>
           ) : (
             <p className="text-sm text-slate-500">Webcam was off for this session.</p>

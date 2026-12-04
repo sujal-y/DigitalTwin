@@ -115,7 +115,7 @@ export function validateJobicyFilters(raw: unknown): JobicyFetchFilters {
 
 /**
  * Normalizes a raw Jobicy API job object into the minimal plain-text fields
- * CareerTwin needs for local skill extraction and source traceability.
+ * DigitalTwin needs for local skill extraction and source traceability.
  */
 export function normalizeJobicyJob(raw: unknown): JobicyJobRecord | null {
   if (!raw || typeof raw !== "object" || Array.isArray(raw)) return null;
@@ -196,7 +196,7 @@ async function fetchJobicyPage(url: URL): Promise<JobicyApiPayload> {
       res = await fetch(url.toString(), {
         headers: {
           Accept: "application/json",
-          "User-Agent": "CareerTwin/0.1 (Jobicy market-skills analyzer)",
+          "User-Agent": "DigitalTwin/0.1 (Jobicy market-skills analyzer)",
         },
         signal: AbortSignal.timeout(REQUEST_TIMEOUT_MS),
         cache: "no-store",

@@ -9,7 +9,7 @@ const lastFeedCall = new Map<string, number>();
 let feedInFlight = false;
 
 const POLICY =
-  "Naukri has no public job-search API and its Terms prohibit automated extraction without written authorisation, so CareerTwin never scrapes naukri.com. Live fetching needs an authorised feed (NAUKRI_FEED_URL); otherwise paste or import postings you opened on Naukri.";
+  "Naukri has no public job-search API and its Terms prohibit automated extraction without written authorisation, so DigitalTwin never scrapes naukri.com. Live fetching needs an authorised feed (NAUKRI_FEED_URL); otherwise paste or import postings you opened on Naukri.";
 
 export function GET() {
   return Response.json({ feedConfigured: feedConfigured(), policy: POLICY });

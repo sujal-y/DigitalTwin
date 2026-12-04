@@ -14,7 +14,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "CareerTwin — AI Resume & Interview Coach",
+  title: "DigitalTwin — AI Resume & Interview Coach",
   description: "Your AI career digital twin: gap detection, adaptive interviews, speech coaching, truthful resumes and roadmaps.",
 };
 

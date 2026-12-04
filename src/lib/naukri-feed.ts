@@ -4,10 +4,10 @@ import { MAX_JOBS, normalizeJob, type JobFilters, type JobPosting } from "./jobs
 /*
  * Naukri has no public job-search API, and its Terms prohibit extracting data with
  * spiders/crawlers or other automated processes without written authorisation from
- * Info Edge. CareerTwin therefore never scrapes naukri.com. Live fetching only runs
+ * Info Edge. DigitalTwin therefore never scrapes naukri.com. Live fetching only runs
  * when an operator configures a feed they are authorised to use (a Naukri/Info Edge
  * partner export, or a licensed provider) via NAUKRI_FEED_URL. The feed contract is
- * CareerTwin's own: GET <url>?role=&location=&q=&limit= returning a JSON array of jobs
+ * DigitalTwin's own: GET <url>?role=&location=&q=&limit= returning a JSON array of jobs
  * (or { "jobs": [...] }); see README "Naukri market skills".
  */
 
@@ -38,7 +38,7 @@ export async function fetchFeed(filters: JobFilters, roleTitle?: string): Promis
   if (filters.keywords) url.searchParams.set("q", filters.keywords);
   url.searchParams.set("limit", String(MAX_JOBS));
 
-  const headers: Record<string, string> = { Accept: "application/json", "User-Agent": "CareerTwin/0.1 (authorised feed client)" };
+  const headers: Record<string, string> = { Accept: "application/json", "User-Agent": "DigitalTwin/0.1 (authorised feed client)" };
   const token = process.env.NAUKRI_FEED_TOKEN?.trim();
   if (token) headers.Authorization = `Bearer ${token}`;
 

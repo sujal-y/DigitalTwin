@@ -26,7 +26,7 @@ export async function GET(req: Request) {
   const user = raw.replace(/^https?:\/\/(www\.)?github\.com\//i, "").replace(/\/.*$/, "").trim();
   if (!/^[a-z\d](?:[a-z\d-]{0,38})$/i.test(user)) return Response.json({ error: "Invalid GitHub username" }, { status: 400 });
 
-  const headers: HeadersInit = { Accept: "application/vnd.github+json", "User-Agent": "CareerTwin" };
+  const headers: HeadersInit = { Accept: "application/vnd.github+json", "User-Agent": "DigitalTwin" };
   if (process.env.GITHUB_TOKEN) headers.Authorization = `Bearer ${process.env.GITHUB_TOKEN}`;
 
   const [uRes, rRes] = await Promise.all([

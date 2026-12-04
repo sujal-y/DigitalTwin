@@ -114,7 +114,7 @@ export default function AtsPage() {
           />
         </div>
         <div className="mt-5 rounded-xl border border-violet-400/20 bg-violet-500/[0.06] p-4 text-sm text-slate-300">
-          <b className="text-violet-200">Integrity guard:</b> CareerTwin never suggests keyword stuffing. ATS filters may pass a stuffed resume, but interviewers ask about every keyword — and the Adaptive Interviewer will too. Missing skills go into your{" "}
+          <b className="text-violet-200">Integrity guard:</b> DigitalTwin never suggests keyword stuffing. ATS filters may pass a stuffed resume, but interviewers ask about every keyword — and the Adaptive Interviewer will too. Missing skills go into your{" "}
           <Link href="/roadmap" className="text-violet-300 underline">
             roadmap
           </Link>{" "}

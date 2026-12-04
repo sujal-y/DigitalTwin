@@ -730,7 +730,7 @@ export function analyzeJobicyMarket(
     })
     .sort((a, b) => b.jobCount - a.jobCount);
 
-  // Group skills by CareerTwin role
+  // Group skills by DigitalTwin role
   const roleMap = new Map<string, typeof perJob>();
   for (const entry of perJob) {
     roleMap.set(entry.roleId, [...(roleMap.get(entry.roleId) ?? []), entry]);

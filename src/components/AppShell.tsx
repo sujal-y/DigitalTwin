@@ -39,7 +39,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
             <BrainCircuit className="h-5 w-5 text-white" />
           </div>
           <div>
-            <div className="text-[15px] font-semibold tracking-tight text-white">CareerTwin</div>
+            <div className="text-[15px] font-semibold tracking-tight text-white">DigitalTwin</div>
             <div className="text-[11px] text-slate-500">AI Resume & Interview Coach</div>
           </div>
         </Link>

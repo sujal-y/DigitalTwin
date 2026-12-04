@@ -214,7 +214,7 @@ export const useApp = create<State>()(
       reset: () => set({ inputs: EMPTY, twin: null, github: undefined, gap: undefined, interviews: [], roadmap: {} }),
     }),
     {
-      name: "careertwin-v1",
+      name: "DigitalTwin-v1",
       merge: (persisted, current) => {
         const p = (persisted ?? {}) as Partial<State>;
         return {

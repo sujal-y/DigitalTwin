@@ -414,7 +414,7 @@ function ProfileTree({ twin }: { twin: Twin }) {
             </div>
           ) : (
             <p className="text-xs text-slate-400">
-              Using CareerTwin&apos;s 87 base skills. Fetch remote postings from Jobicy on the Roadmap page to discover and approve new market skills.
+              Using DigitalTwin&apos;s 87 base skills. Fetch remote postings from Jobicy on the Roadmap page to discover and approve new market skills.
             </p>
           )}
         </Card>

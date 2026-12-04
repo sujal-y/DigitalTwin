@@ -78,7 +78,7 @@ export function MarketSkills({ defaultRole }: { defaultRole?: string }) {
     setPhase({ step: "Extracting skills locally…", pct: 58 });
     await new Promise((r) => setTimeout(r, 30));
 
-    setPhase({ step: "Comparing against CareerTwin's 87 existing skills…", pct: 78 });
+    setPhase({ step: "Comparing against DigitalTwin's 87 existing skills…", pct: 78 });
     const result = analyzeJobicyMarket(jobs, {
       approved: jobicy.active,
       filters,
@@ -231,7 +231,7 @@ export function MarketSkills({ defaultRole }: { defaultRole?: string }) {
     setNotice({
       tone: "success",
       text:
-        `Approved ${ids.length} skill${ids.length === 1 ? "" : "s"} into CareerTwin's dynamic catalog.` +
+        `Approved ${ids.length} skill${ids.length === 1 ? "" : "s"} into DigitalTwin's dynamic catalog.` +
         (addedToTwin.length
           ? ` Found in your own resume/GitHub: ${addedToTwin.join(", ")} (existing skill scores unchanged).`
           : " User proficiency was not modified — market skills remain separate from proven user skills."),
@@ -450,7 +450,7 @@ export function MarketSkills({ defaultRole }: { defaultRole?: string }) {
           {jobicy.pending.length > 0 ? (
             <>
               <p className="mb-3 text-xs leading-relaxed text-slate-400">
-                These skills appeared in multiple analyzed postings (or in our market taxonomy) and are not part of CareerTwin&apos;s original 87 skills. Approving adds them to your dynamic market catalog for Roadmap, Gap Detector, and ATS matching — <strong className="text-slate-300">without</strong> marking them as skills you possess.
+                These skills appeared in multiple analyzed postings (or in our market taxonomy) and are not part of DigitalTwin&apos;s original 87 skills. Approving adds them to your dynamic market catalog for Roadmap, Gap Detector, and ATS matching — <strong className="text-slate-300">without</strong> marking them as skills you possess.
               </p>
 
               <div className="mb-3 flex flex-wrap items-center gap-2">

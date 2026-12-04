@@ -13,7 +13,7 @@ export function PageHeader({ icon: Icon, title, subtitle, children }: { icon: Re
     <div className="mb-7 flex flex-wrap items-end justify-between gap-4">
       <div>
         <div className="mb-2 flex items-center gap-2 text-xs font-medium uppercase tracking-[0.18em] text-violet-300/80">
-          <Icon className="h-3.5 w-3.5" /> CareerTwin
+          <Icon className="h-3.5 w-3.5" /> DigitalTwin
         </div>
         <h1 className="text-3xl font-semibold tracking-tight text-white">{title}</h1>
         <p className="mt-1.5 max-w-2xl text-sm text-slate-400">{subtitle}</p>

@@ -39,7 +39,7 @@ export default function Dashboard() {
             Don&apos;t just fix your resume. <span className="gradient-text">Build your Career Digital Twin.</span>
           </h1>
           <p className="mt-4 max-w-2xl text-base text-slate-300">
-            CareerTwin turns your resume, GitHub and LinkedIn into a living AI profile — then tells you exactly what to do next: which roles fit, what&apos;s missing, how to prove it, and how to
+            DigitalTwin turns your resume, GitHub and LinkedIn into a living AI profile — then tells you exactly what to do next: which roles fit, what&apos;s missing, how to prove it, and how to
             nail the interview.
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
