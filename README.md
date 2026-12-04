@@ -1,11 +1,11 @@
-# CareerTwin — AI Resume & Interview Coach
+# DigitalTwin — AI Resume & Interview Coach
 
 > Don't just fix your resume. Build your **Career Digital Twin** — an AI profile that evolves with you and tells you exactly what to do next.
 
 ## Quick start
 
 ```bash
-cd careertwin
+cd DigitalTwin
 npm install
 cp .env.example .env.local   # optional: add GEMINI_API_KEY or OPENAI_API_KEY (Groq works too)
 npm run dev                   # http://localhost:3000
@@ -76,9 +76,9 @@ Two other network calls are not this language model:
 
 ## Naukri market skills (`/roadmap` → "Update Skills from Naukri")
 
-Analyses job postings, ranks the skills employers ask for, and grows CareerTwin's skill library beyond the 87 built-in skills.
+Analyses job postings, ranks the skills employers ask for, and grows DigitalTwin's skill library beyond the 87 built-in skills.
 
-**How Naukri data is accessed.** Naukri has no public job-search API, and its Terms prohibit extracting data "using any automated process such as spiders, crawlers etc." without written authorisation from Info Edge. Its `robots.txt` also blocks AI crawlers. CareerTwin therefore **never scrapes naukri.com**. There are three sources:
+**How Naukri data is accessed.** Naukri has no public job-search API, and its Terms prohibit extracting data "using any automated process such as spiders, crawlers etc." without written authorisation from Info Edge. Its `robots.txt` also blocks AI crawlers. DigitalTwin therefore **never scrapes naukri.com**. There are three sources:
 
 | Source | When to use it |
 |---|---|
@@ -94,7 +94,7 @@ Analyses job postings, ranks the skills employers ask for, and grows CareerTwin'
 4. For each skill the engine computes how many postings mention it, the % of postings, trending status (≥25% of postings and at least 2), role association, high and low demand, and soft-skill asks.
 5. A new term is only *suggested* if it is in the vocabulary or appears in at least 2 postings. Terms seen once are shown but not suggested.
 
-**How the local catalog is updated.** `skills.ts` is never modified at runtime. Suggestions go to a **review queue**, and only the skills you approve become active. Active market skills are stored in the Zustand store (`market` in `careertwin-v1`, `localStorage`), each with its source, first-seen and last-updated dates, and demand. `withExtraSkills()` overlays them on the base catalog whenever the engine runs: twin building, the JD gap detector, and the roadmap's "Market demand" column. Base skills can never be overridden. Saved data is validated on load, and corrupt entries are dropped so the base catalog keeps working. A failed fetch never changes the library.
+**How the local catalog is updated.** `skills.ts` is never modified at runtime. Suggestions go to a **review queue**, and only the skills you approve become active. Active market skills are stored in the Zustand store (`market` in `DigitalTwin-v1`, `localStorage`), each with its source, first-seen and last-updated dates, and demand. `withExtraSkills()` overlays them on the base catalog whenever the engine runs: twin building, the JD gap detector, and the roadmap's "Market demand" column. Base skills can never be overridden. Saved data is validated on load, and corrupt entries are dropped so the base catalog keeps working. A failed fetch never changes the library.
 
 Market skills are **recommendations, not skills you have**. Approving one only re-scans *your own* resume, GitHub and LinkedIn text. If you mention it there, it gets that evidence (for example "listed" means 🟡 Learning). Otherwise it shows as 🔴 Missing. Existing skill evidence and strengths are never changed. The market column is excluded from roadmap progress. Your resume and twin are never sent to Naukri or the feed; only the role, location and keyword filters are.
 
